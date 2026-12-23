@@ -1,0 +1,47 @@
+:root {
+  /* Core Palette */
+  --bg: #0B0B0C;
+  --surface: #1B1B1E;
+  --surface-elevated: #232327;
+  --text: #F2F2F2;
+  --muted: #9A9AA2;
+  --line: rgba(255, 255, 255, 0.12);
+  --light-bg: #F2F0EA;
+  --light-text: #111113;
+  --light-muted: #52525B;
+  --light-line: rgba(17, 17, 19, 0.14);
+  --accent: #C6FF3D;
+  --accent-ink: #0B0B0C;
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.85rem, 7.6vw, 7.8rem);
+  --text-h1: clamp(2.5rem, 6.4vw, 6.5rem);
+  --text-h2: clamp(2rem, 4.5vw, 4.5rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 2.1rem);
+  --text-lead: clamp(1.1rem, 1.5vw, 1.4rem);
+  --text-body: clamp(0.95rem, 1.05vw, 1.0625rem);
+  --text-mono: clamp(0.72rem, 0.85vw, 0.84rem);
+
+  /* Layout */
+  --container-max: 1440px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --section-py: clamp(72px, 10vw, 148px);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Z-index layers */
+  --z-grain: 5;
+  --z-header: 60;
+  --z-menu: 75;
+  --z-lightbox: 90;
+  --z-transition: 95;
+  --z-cursor: 98;
+  --z-preloader: 9999;
+}
